@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lehome-cli"
+version = "0.2.1"
+description = "LeHome Challenge CLI distributed via uv tool run"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+lehome = "lehome_cli.cli:main"
+
+[project.urls]
+Repository = "https://github.com/sudo-yf/lehome"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lehome_cli"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/lehome_cli/bundle" = "lehome_cli/bundle"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/README.md",
+  "/bootstrap.sh",
+  "/pyproject.toml",
+  "/tools/import_runtime.py",
+  "/src/lehome_cli/__init__.py",
+  "/src/lehome_cli/__main__.py",
+  "/src/lehome_cli/cli.py",
+  "/src/lehome_cli/commands.py",
+  "/src/lehome_cli/doctor.py",
+  "/src/lehome_cli/menu.py",
+  "/src/lehome_cli/runtime.py",
+  "/src/lehome_cli/bundle",
+]

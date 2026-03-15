@@ -1,0 +1,56 @@
+{
+  "bundle_version": "233e512a629ba483",
+  "file_count": 8,
+  "files": [
+    {
+      "bundle_relpath": "all.sh",
+      "sha256": "7952717ee4ea147058be3715b62100ebf26c62428bd788a80c972ec433ad4914",
+      "size": 133017,
+      "source_relpath": "all.sh"
+    },
+    {
+      "bundle_relpath": "v1/step1.sh",
+      "sha256": "9adc605756ad8211f3c88d40202b1beabc5331bf757d8ae2e99f0be9e5fcc2f3",
+      "size": 2687,
+      "source_relpath": "v1/step1.sh"
+    },
+    {
+      "bundle_relpath": "v1/step2.sh",
+      "sha256": "973efd989cd2f54beee574e4ae007d195335bfea40a5ac3b2aaf78028e348b88",
+      "size": 2190,
+      "source_relpath": "v1/step2.sh"
+    },
+    {
+      "bundle_relpath": "v1/step3.sh",
+      "sha256": "e6f526a004dabe7456232de9f0c44116fa9183567f6ceb490eb37ab12117718b",
+      "size": 3855,
+      "source_relpath": "v1/step3.sh"
+    },
+    {
+      "bundle_relpath": "v1/step_ai.sh",
+      "sha256": "bfbca71335419abebe9775aee2455e314070350d006c0a36c3692f4952061cb1",
+      "size": 3776,
+      "source_relpath": "v1/step_ai.sh"
+    },
+    {
+      "bundle_relpath": "v1/step_diff.sh",
+      "sha256": "39d22cda99a0183bdadf180a95c776a5702ae739e34440319b9223996dd7e5b1",
+      "size": 1428,
+      "source_relpath": "v1/step_diff.sh"
+    },
+    {
+      "bundle_relpath": "v1/step_git.sh",
+      "sha256": "460cdbcdfd5ff25cd9c7a574faa28980691c8f3c460a5cfaf0f9fbc8c4e2caff",
+      "size": 2530,
+      "source_relpath": "v1/step_git.sh"
+    },
+    {
+      "bundle_relpath": "v1/step_vpn.sh",
+      "sha256": "4a2c4c924d8b98957745ccb2dc3b677c0fd4f93cbc9c7f6f0697db94af23b6e2",
+      "size": 4009,
+      "source_relpath": "v1/step_vpn.sh"
+    }
+  ],
+  "imported_at": "2026-03-15T11:18:50.409932Z",
+  "source_dir": "/root/data/lehome_cli"
+}
