@@ -13,10 +13,10 @@
 推荐直接运行：
 
 ```bash
-uv tool run --from git+https://github.com/sudo-yf/lehome.git lehome
+uvx lehome
 ```
 
-也可以用 `uvx`：
+如果你想在 PyPI 发布前先从 GitHub 直接跑：
 
 ```bash
 uvx --from git+https://github.com/sudo-yf/lehome.git lehome
@@ -25,6 +25,17 @@ uvx --from git+https://github.com/sudo-yf/lehome.git lehome
 常用命令：
 
 ```bash
+uvx lehome --help
+uvx lehome all --list
+uvx lehome step1
+uvx lehome step2
+uvx lehome step3
+uvx lehome ai
+uvx lehome git 1
+uvx lehome diff
+uvx lehome vpn
+uvx lehome doctor
+uvx lehome version
 uv tool run --from git+https://github.com/sudo-yf/lehome.git lehome --help
 uv tool run --from git+https://github.com/sudo-yf/lehome.git lehome all --list
 uv tool run --from git+https://github.com/sudo-yf/lehome.git lehome step1

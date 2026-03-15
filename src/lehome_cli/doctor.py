@@ -19,7 +19,7 @@ from .runtime import (
 
 def package_version() -> str:
     try:
-        return metadata.version("lehome-cli")
+        return metadata.version("lehome")
     except metadata.PackageNotFoundError:
         return __version__
 
